@@ -1,0 +1,13 @@
+# Training / experiment notebook (use Python 3.10-3.12). Install PyTorch first, matching your hardware:
+#   CPU:         pip install torch torchvision
+#   NVIDIA GPU:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+pillow>=10.2
+opencv-python-headless>=4.9
+jupyterlab>=4.0
+ipykernel>=6.29
+# only needed to run the unit tests:
+scikit-learn>=1.4
+scipy>=1.11

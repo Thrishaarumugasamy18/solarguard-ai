@@ -1,0 +1,12 @@
+# Real-time project notebook (training + explainability). Use Python 3.10-3.12.
+# Install PyTorch from https://pytorch.org/get-started/locally/ (CPU or CUDA build), needs torch >= 2.3
+torch>=2.3
+torchvision>=0.18
+numpy>=1.26
+pillow>=10.2
+matplotlib>=3.8
+pandas>=2.1
+jupyter>=1.0
+# only for step 7 of the notebook (verifying the export with the website backend)
+opencv-python-headless>=4.9
+python-dotenv>=1.0

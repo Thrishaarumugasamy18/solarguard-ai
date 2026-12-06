@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-paper text-navy-900 antialiased; font-family: Manrope, "Segoe UI", system-ui, sans-serif; }
+  :focus-visible { @apply outline-none ring-2 ring-teal2-500 ring-offset-2; }
+  h1, h2, h3 { letter-spacing: -0.01em; }
+}
+
+.login-background {
+  background:
+    radial-gradient(ellipse at 12% 18%, rgb(26 154 160 / 22%), transparent 38%),
+    radial-gradient(ellipse at 82% 86%, rgb(47 143 98 / 28%), transparent 42%),
+    linear-gradient(125deg, #0b1829 0%, #12263f 54%, #123a3a 100%);
+}
+
+.login-grid {
+  background-image:
+    linear-gradient(rgb(255 255 255 / 4%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 4%) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 12%, transparent 82%);
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-navy-100 bg-white shadow-card; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-solar-700 text-white hover:bg-solar-800; }
+  .btn-navy { @apply btn bg-navy-900 text-white hover:bg-navy-800; }
+  .btn-ghost { @apply btn border border-navy-200 bg-white text-navy-800 hover:bg-navy-50; }
+  .btn-danger { @apply btn border border-red-200 bg-white text-red-700 hover:bg-red-50; }
+  .input { @apply w-full rounded-xl border border-navy-200 bg-white px-3 py-2 text-sm text-navy-900 placeholder:text-navy-400 disabled:bg-navy-50; }
+  .label { @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-navy-600; }
+}

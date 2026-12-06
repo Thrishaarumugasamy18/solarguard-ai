@@ -1,0 +1,7 @@
+Modality,Map,Images,Deletion AUC (lower = better),Insertion AUC (higher = better)
+EL,Grad-CAM,8,0.294 ± 0.047,0.418 ± 0.047
+EL,Grad-CAM++,8,0.280 ± 0.039,0.373 ± 0.049
+EL,Random (reference),8,0.538 ± 0.070,0.537 ± 0.070
+IR,Grad-CAM,8,0.221 ± 0.022,0.266 ± 0.030
+IR,Grad-CAM++,8,0.256 ± 0.022,0.257 ± 0.027
+IR,Random (reference),8,0.104 ± 0.031,0.104 ± 0.031

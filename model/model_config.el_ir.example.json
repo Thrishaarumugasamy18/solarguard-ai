@@ -1,0 +1,126 @@
+{
+  "model_name": "ResNet-50 multi-task (EL+IR)",
+  "checkpoint": "model/checkpoints/solar_el_ir_mtl.pth",
+  "architecture": "multitask_resnet50",
+  "input_size": [
+    224,
+    224
+  ],
+  "input_channels": 3,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "heads": {
+    "defect": {
+      "classes": [
+        {
+          "name": "Normal",
+          "is_normal": true,
+          "description": "No defect (EL or IR)"
+        },
+        {
+          "name": "EL defect",
+          "is_normal": false,
+          "description": "Electroluminescence cell"
+        },
+        {
+          "name": "Cell",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Cell-Multi",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Cracking",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Diode",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Diode-Multi",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Hot-Spot",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Hot-Spot-Multi",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Offline-Module",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Shadowing",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Soiling",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        },
+        {
+          "name": "Vegetation",
+          "is_normal": false,
+          "description": "Infrared thermal anomaly"
+        }
+      ]
+    },
+    "severity": {
+      "classes": [
+        {
+          "name": "Normal",
+          "tier": "normal",
+          "dataset_label": "0.0"
+        },
+        {
+          "name": "Mild",
+          "tier": "mild",
+          "dataset_label": "0.3333"
+        },
+        {
+          "name": "Moderate",
+          "tier": "moderate",
+          "dataset_label": "0.6667"
+        },
+        {
+          "name": "Critical",
+          "tier": "critical",
+          "dataset_label": "1.0"
+        }
+      ]
+    }
+  },
+  "severity_applies_to_defect_classes": [
+    "Normal",
+    "EL defect"
+  ],
+  "gradcam": {
+    "enabled": true,
+    "method": "gradcam",
+    "target_layer": "layer4",
+    "target_head": "defect"
+  },
+  "notes": "Shared ResNet backbone trained on ELPV (EL) + InfraredSolarModules (IR). Severity labels exist only for EL (dataset-derived from ELPV defect probability), so severity is shown for EL images only."
+}

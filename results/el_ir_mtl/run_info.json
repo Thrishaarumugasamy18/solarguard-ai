@@ -1,0 +1,20 @@
+{
+  "quick_mode": true,
+  "device": "cpu",
+  "torch": "2.15.0+cpu",
+  "python": "3.12.8",
+  "seeds": [
+    42
+  ],
+  "split_seed": 42,
+  "backbone": "resnet18",
+  "pretrained": true,
+  "epochs": 2,
+  "samples_per_epoch": 640,
+  "w_sev": 1.0,
+  "ir_max_per_class": 200,
+  "el_defect_min_prob": 0.0,
+  "n_el": 2624,
+  "n_ir": 2375,
+  "split_sha1": "c179ac26ef9e5707638e3d1ed7a94cd36d8e18b0"
+}

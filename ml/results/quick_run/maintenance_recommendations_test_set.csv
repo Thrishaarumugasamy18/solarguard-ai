@@ -1,0 +1,103 @@
+﻿file,modality,true_class,predicted_class,class_confidence,predicted_severity,severity_confidence,severity_label_source,priority,suggested_action,needs_engineer_verification
+cell2071.png,EL,EL-Defective,EL-Defective,0.6402,Normal,0.5817,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell0721.png,EL,Normal,EL-Defective,0.56,Normal,0.3797,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell0331.png,EL,Normal,EL-Defective,0.6286,Normal,0.4155,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell2148.png,EL,Normal,Normal,0.5919,Normal,0.4636,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1066.png,EL,Normal,Normal,0.612,Normal,0.3959,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1003.png,EL,EL-Defective,Normal,0.5674,Normal,0.4917,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell2121.png,EL,Normal,EL-Defective,0.5885,Normal,0.4622,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1705.png,EL,Normal,EL-Defective,0.6209,Normal,0.5053,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell2122.png,EL,EL-Defective,EL-Defective,0.5576,Normal,0.4633,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell0916.png,EL,EL-Defective,Normal,0.6021,Normal,0.6386,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1606.png,EL,Normal,Normal,0.6226,Normal,0.6199,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell0410.png,EL,Normal,Normal,0.5687,Normal,0.4543,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell0296.png,EL,EL-Defective,EL-Defective,0.5798,Normal,0.5293,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1120.png,EL,Normal,Normal,0.7132,Normal,0.7591,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1909.png,EL,Normal,EL-Defective,0.6409,Normal,0.4874,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1190.png,EL,EL-Defective,Normal,0.6503,Normal,0.6137,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell0233.png,EL,EL-Defective,EL-Defective,0.6287,Normal,0.4345,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1786.png,EL,Normal,EL-Defective,0.6135,Normal,0.4955,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1436.png,EL,Normal,Normal,0.5553,Normal,0.4659,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1360.png,EL,Normal,Normal,0.6142,Normal,0.487,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1304.png,EL,EL-Defective,Normal,0.5923,Normal,0.4965,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell1113.png,EL,Normal,Normal,0.6996,Normal,0.7116,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell2018.png,EL,EL-Defective,EL-Defective,0.6119,Normal,0.4924,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+cell0206.png,EL,EL-Defective,EL-Defective,0.588,Normal,0.5484,dataset,None,No defect-related action indicated by the model; continue routine inspection.,True
+16359.jpg,IR,Normal,IR:Hot-Spot-Multi,0.1224,Mild,0.2738,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+19703.jpg,IR,Normal,IR:Cell,0.1136,Critical,0.2841,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+11870.jpg,IR,Normal,IR:Cell,0.1193,Critical,0.2889,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+11249.jpg,IR,Normal,IR:Cell,0.1195,Critical,0.2771,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+17082.jpg,IR,Normal,IR:Soiling,0.1006,Normal,0.2724,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+14505.jpg,IR,Normal,IR:Cell,0.105,Critical,0.2726,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+14510.jpg,IR,Normal,IR:Hot-Spot-Multi,0.1187,Critical,0.3282,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+10247.jpg,IR,Normal,IR:Hot-Spot-Multi,0.1022,Critical,0.3021,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+14201.jpg,IR,Normal,IR:Cell-Multi,0.1069,Critical,0.2921,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+14893.jpg,IR,Normal,IR:Cell,0.1139,Normal,0.2828,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+16854.jpg,IR,Normal,IR:Cell,0.1193,Mild,0.2694,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+17046.jpg,IR,Normal,IR:Cell-Multi,0.1312,Mild,0.2937,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+6326.jpg,IR,IR:Cell,IR:Cell-Multi,0.1397,Critical,0.274,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+5447.jpg,IR,IR:Cell,IR:Hot-Spot-Multi,0.1274,Normal,0.3023,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+6367.jpg,IR,IR:Cell,IR:Hot-Spot-Multi,0.1093,Moderate,0.2663,rule-derived,Medium,"Schedule a follow-up inspection and confirm with a second method (visual, I-V, repeat imaging).",True
+5614.jpg,IR,IR:Cell,IR:Cell-Multi,0.1306,Moderate,0.2738,rule-derived,Medium,"Schedule a follow-up inspection and confirm with a second method (visual, I-V, repeat imaging).",True
+5336.jpg,IR,IR:Cell,IR:Cell,0.116,Mild,0.2949,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+6039.jpg,IR,IR:Cell,IR:Cell-Multi,0.1103,Critical,0.2661,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+4645.jpg,IR,IR:Cell-Multi,IR:Hot-Spot-Multi,0.1137,Critical,0.296,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+4301.jpg,IR,IR:Cell-Multi,IR:Cell-Multi,0.1277,Mild,0.2894,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+4710.jpg,IR,IR:Cell-Multi,IR:Hot-Spot-Multi,0.1123,Mild,0.2787,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+4296.jpg,IR,IR:Cell-Multi,IR:Hot-Spot-Multi,0.1303,Mild,0.2683,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+4388.jpg,IR,IR:Cell-Multi,IR:Cell,0.1089,Mild,0.2679,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+3905.jpg,IR,IR:Cell-Multi,IR:Hot-Spot-Multi,0.1236,Mild,0.2823,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+7436.jpg,IR,IR:Cracking,IR:Cell-Multi,0.1167,Critical,0.2745,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+7232.jpg,IR,IR:Cracking,IR:Cell-Multi,0.1276,Critical,0.2737,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+7689.jpg,IR,IR:Cracking,IR:Cell-Multi,0.1339,Mild,0.2818,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+7666.jpg,IR,IR:Cracking,IR:Cell-Multi,0.1212,Mild,0.2788,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+7625.jpg,IR,IR:Cracking,IR:Cell-Multi,0.1391,Mild,0.2757,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+7615.jpg,IR,IR:Cracking,IR:Cell-Multi,0.121,Normal,0.3061,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+2111.jpg,IR,IR:Diode,IR:Hot-Spot-Multi,0.1162,Mild,0.2582,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+1769.jpg,IR,IR:Diode,IR:Cell-Multi,0.1255,Critical,0.2713,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+1653.jpg,IR,IR:Diode,IR:Cell-Multi,0.1142,Mild,0.2986,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+2302.jpg,IR,IR:Diode,IR:Hot-Spot-Multi,0.1214,Critical,0.3019,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+2349.jpg,IR,IR:Diode,IR:Hot-Spot-Multi,0.1274,Critical,0.3013,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+1055.jpg,IR,IR:Diode,IR:Cell-Multi,0.1566,Normal,0.4352,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+865.jpg,IR,IR:Diode-Multi,IR:Cell-Multi,0.1089,Critical,0.2976,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+940.jpg,IR,IR:Diode-Multi,IR:Cell,0.1182,Critical,0.2956,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+900.jpg,IR,IR:Diode-Multi,IR:Cell,0.1207,Critical,0.265,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+895.jpg,IR,IR:Diode-Multi,IR:Cell-Multi,0.1035,Critical,0.2897,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+996.jpg,IR,IR:Diode-Multi,IR:Hot-Spot-Multi,0.1181,Critical,0.311,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+903.jpg,IR,IR:Diode-Multi,IR:Hot-Spot-Multi,0.1053,Critical,0.2984,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+6970.jpg,IR,IR:Hot-Spot,IR:Hot-Spot-Multi,0.1132,Critical,0.3107,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+6733.jpg,IR,IR:Hot-Spot,IR:Cell-Multi,0.1161,Normal,0.3856,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+6806.jpg,IR,IR:Hot-Spot,IR:Cell,0.1103,Critical,0.2956,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+6898.jpg,IR,IR:Hot-Spot,IR:Hot-Spot-Multi,0.1313,Critical,0.3033,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+6865.jpg,IR,IR:Hot-Spot,IR:Hot-Spot-Multi,0.1092,Critical,0.292,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+6857.jpg,IR,IR:Hot-Spot,IR:Cell,0.1223,Mild,0.2852,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+7995.jpg,IR,IR:Hot-Spot-Multi,IR:Hot-Spot-Multi,0.1099,Critical,0.27,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+7979.jpg,IR,IR:Hot-Spot-Multi,IR:Cell,0.1257,Critical,0.3078,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+8113.jpg,IR,IR:Hot-Spot-Multi,IR:Hot-Spot-Multi,0.1323,Critical,0.2827,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+8085.jpg,IR,IR:Hot-Spot-Multi,IR:Cell,0.1144,Critical,0.3123,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+8106.jpg,IR,IR:Hot-Spot-Multi,IR:Hot-Spot-Multi,0.1125,Normal,0.2915,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+7976.jpg,IR,IR:Hot-Spot-Multi,IR:Cell-Multi,0.1206,Normal,0.2816,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+149.jpg,IR,IR:Offline-Module,IR:Cell-Multi,0.1053,Critical,0.2788,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+186.jpg,IR,IR:Offline-Module,IR:Cell,0.1219,Normal,0.2774,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+469.jpg,IR,IR:Offline-Module,IR:Cell-Multi,0.1378,Normal,0.2891,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+216.jpg,IR,IR:Offline-Module,IR:Cell-Multi,0.1186,Critical,0.3461,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+108.jpg,IR,IR:Offline-Module,IR:Hot-Spot-Multi,0.1301,Normal,0.3054,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+412.jpg,IR,IR:Offline-Module,IR:Hot-Spot-Multi,0.1087,Moderate,0.2587,rule-derived,Medium,"Schedule a follow-up inspection and confirm with a second method (visual, I-V, repeat imaging).",True
+2782.jpg,IR,IR:Shadowing,IR:Cell,0.1205,Critical,0.2916,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+3401.jpg,IR,IR:Shadowing,IR:Cell,0.1143,Critical,0.2921,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+3008.jpg,IR,IR:Shadowing,IR:Cell,0.1079,Critical,0.2922,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+3236.jpg,IR,IR:Shadowing,IR:Cell-Multi,0.1123,Critical,0.283,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+3546.jpg,IR,IR:Shadowing,IR:Cell,0.1058,Normal,0.3218,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+2684.jpg,IR,IR:Shadowing,IR:Cell,0.12,Critical,0.2913,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+8183.jpg,IR,IR:Soiling,IR:Hot-Spot-Multi,0.1567,Mild,0.2974,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+8269.jpg,IR,IR:Soiling,IR:Hot-Spot-Multi,0.1119,Moderate,0.2702,rule-derived,Medium,"Schedule a follow-up inspection and confirm with a second method (visual, I-V, repeat imaging).",True
+8348.jpg,IR,IR:Soiling,IR:Cell-Multi,0.1207,Mild,0.2726,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+8206.jpg,IR,IR:Soiling,IR:Cell-Multi,0.1511,Normal,0.2699,rule-derived,None,No defect-related action indicated by the model; continue routine inspection.,True
+8221.jpg,IR,IR:Soiling,IR:Cell-Multi,0.14,Mild,0.2697,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+8177.jpg,IR,IR:Soiling,IR:Hot-Spot-Multi,0.1105,Critical,0.2991,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+9719.jpg,IR,IR:Vegetation,IR:Hot-Spot-Multi,0.1154,Critical,0.3001,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+9332.jpg,IR,IR:Vegetation,IR:Cell,0.1208,Critical,0.2651,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+9513.jpg,IR,IR:Vegetation,IR:Cell-Multi,0.1276,Mild,0.3031,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+8722.jpg,IR,IR:Vegetation,IR:Cell,0.1046,Critical,0.2726,rule-derived,High - urgent,Prioritise for urgent on-site verification by an engineer.,True
+9072.jpg,IR,IR:Vegetation,IR:Hot-Spot-Multi,0.1078,Mild,0.2986,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True
+8787.jpg,IR,IR:Vegetation,IR:Hot-Spot-Multi,0.1205,Mild,0.2804,rule-derived,Low,Monitor; include in the next routine inspection and compare with earlier images.,True

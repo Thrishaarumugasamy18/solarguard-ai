@@ -1,0 +1,90 @@
+{
+  "model_name": "Shared-backbone MTL ResNet-50 (IR)",
+  "checkpoint": "model/checkpoints/solar_multitask_ir.pth",
+  "architecture": "multitask_resnet50",
+  "input_size": [
+    224,
+    224
+  ],
+  "input_channels": 3,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "heads": {
+    "defect": {
+      "classes": [
+        {
+          "name": "Normal",
+          "is_normal": true
+        },
+        {
+          "name": "Cell"
+        },
+        {
+          "name": "Cell-Multi"
+        },
+        {
+          "name": "Cracking"
+        },
+        {
+          "name": "Diode"
+        },
+        {
+          "name": "Diode-Multi"
+        },
+        {
+          "name": "Hot-Spot"
+        },
+        {
+          "name": "Hot-Spot-Multi"
+        },
+        {
+          "name": "Offline-Module"
+        },
+        {
+          "name": "Shadowing"
+        },
+        {
+          "name": "Soiling"
+        },
+        {
+          "name": "Vegetation"
+        }
+      ]
+    },
+    "severity": {
+      "classes": [
+        {
+          "name": "No severity",
+          "tier": "normal"
+        },
+        {
+          "name": "Mild",
+          "tier": "mild"
+        },
+        {
+          "name": "Moderate",
+          "tier": "moderate"
+        },
+        {
+          "name": "Critical",
+          "tier": "critical"
+        }
+      ]
+    }
+  },
+  "gradcam": {
+    "enabled": true,
+    "method": "gradcam",
+    "target_layer": "layer4",
+    "target_head": "defect"
+  },
+  "notes": "Exported from the shared-backbone multi-task model for the IR modality. IR severity labels are rule-derived (weak labels), not measured; treat as an indicative priority."
+}

@@ -1,0 +1,12 @@
+{
+  "model_name": "ResNet18 binary baseline (ELPV)",
+  "checkpoint": "model/checkpoints/resnet18_binary.pth",
+  "architecture": "resnet18",
+  "input_size": [224, 224],
+  "input_channels": 3,
+  "heads": {
+    "defect": { "classes": [ { "name": "Normal", "is_normal": true }, { "name": "Defective" } ] }
+  },
+  "gradcam": { "enabled": true, "method": "gradcam", "target_layer": "layer4" },
+  "notes": "Defect-only model: the app will say 'Severity prediction unavailable' instead of inventing a severity."
+}
